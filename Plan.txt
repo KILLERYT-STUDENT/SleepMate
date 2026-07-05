@@ -1,0 +1,26 @@
+Hey Buddy, Welcome back.
+
+Probelm - When i go to sleep, i always like to listen music, but the problem is that the music countisosly running whole night and i sleep. 
+          That affect on my phone battery.
+
+Solution - To encounter this problem,
+           we will create a application where user can set a timer/Countdown.
+           The algo of application will work like that when timer over it close thr application which are running in the background & phone screen get off.
+
+
+Keypoints :- 
+         1 - Maximum Time can set for 3hours.
+         2 - To start the countdown, the button down side were to set time.
+         3 - It contain only Homescreen & settings page.
+         4 - Settings Contain 
+             (i) - Only off Music 
+             (ii) - Only off phone
+             (iii) - Off Both 
+        5 - You have to do better code, and you can take permission from phone to make it work fully.
+
+Buddy Maybe The key points are Up down, not written in correct formate but Understand it.
+
+App Name - SleepMate
+Logo - A baby Sleeping, and Music Logo Behind baby.
+Theme - Dark
+Color's - SKy blue and Purple
